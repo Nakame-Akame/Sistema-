@@ -1,0 +1,75 @@
+CRONOGRAMA DE ACTIVIDADES
+
+OPERACIONES / PASOS / SUBPASOS
+
+1. Planeación inicial del proyecto
+1.1. Definición del alcance y objetivos del sistema SmartGov.
+1.2. Identificación de los módulos principales: autenticación, dashboard, trámites y perfil.
+1.3. Determinación de los requisitos funcionales y no funcionales.
+1.4. Elaboración del cronograma general de desarrollo.
+
+2. Configuración del entorno de desarrollo
+2.1. Instalación de herramientas y dependencias del proyecto.
+2.2. Preparación del entorno de Expo para la aplicación móvil.
+2.3. Configuración del backend Flask y de la base de datos.
+2.4. Verificación de la estructura del repositorio y control de versiones.
+
+3. Diseño de la arquitectura del sistema
+3.1. Definición de la comunicación entre frontend y backend.
+3.2. Organización de servicios, rutas y recursos compartidos.
+3.3. Diseño de la lógica de navegación entre pantallas.
+3.4. Establecimiento de estándares de programación y presentación.
+
+4. Desarrollo de la interfaz de usuario
+4.1. Diseño y estructura de las pantallas de inicio, login y registro.
+4.2. Implementación del dashboard principal con acceso rápido a los servicios.
+4.3. Desarrollo de la vista de trámites y estado de solicitudes.
+4.4. Creación de la pantalla de perfil y opciones de usuario.
+
+5. Implementación de la autenticación
+5.1. Desarrollo del flujo de acceso con correo y contraseña.
+5.2. Integración del registro de usuarios.
+5.3. Validación de sesiones y persistencia de datos del usuario.
+5.4. Verificación del acceso correcto al sistema.
+
+6. Integración con el backend
+6.1. Conexión de la app con los endpoints de login y registro.
+6.2. Gestión de respuestas del servidor y manejo de datos del usuario.
+6.3. Validación de la comunicación entre frontend y backend.
+6.4. Ajuste de parámetros de conexión y rutas de acceso.
+
+7. Desarrollo de funciones de trámites
+7.1. Visualización de trámites disponibles.
+7.2. Consulta del estatus de cada trámite.
+7.3. Generación de documentos y exportación de información en formato PDF.
+7.4. Organización de la información para su seguimiento por parte del usuario.
+
+8. Ajustes visuales y experiencia de usuario
+8.1. Optimización del diseño y consistencia de estilos en todas las pantallas.
+8.2. Mejora de la navegación entre secciones de la aplicación.
+8.3. Validación de la usabilidad en dispositivos móviles.
+8.4. Ajuste fino de textos, botones y accesos principales.
+
+9. Pruebas funcionales del sistema
+9.1. Verificación del flujo completo de login y registro.
+9.2. Prueba del dashboard, trámites y perfil.
+9.3. Confirmación del correcto funcionamiento de exportación y visualización de información.
+9.4. Revisión de estabilidad y rendimiento general.
+
+10. Optimización y corrección final
+10.1. Ajuste de detalles visuales y de interacción.
+10.2. Corrección de inconsistencias detectadas durante la validación.
+10.3. Preparación de la versión final del proyecto.
+10.4. Verificación de la coherencia de todas las pantallas.
+
+11. Documentación y presentación del proyecto
+11.1. Organización de la información técnica y funcional del sistema.
+11.2. Elaboración de materiales de apoyo para la presentación.
+11.3. Preparación de la explicación del funcionamiento general del proyecto.
+11.4. Revisión final de los entregables.
+
+12. Cierre del proyecto
+12.1. Revisión final de la aplicación completa.
+12.2. Ajustes finales de estabilidad y presentación.
+12.3. Confirmación de cumplimiento de objetivos planteados.
+12.4. Entrega del proyecto listo para uso.
